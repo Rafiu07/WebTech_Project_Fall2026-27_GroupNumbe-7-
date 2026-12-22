@@ -1,0 +1,115 @@
+body {
+    margin: 0;
+    font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+    background-color: antiquewhite;
+    color: #1f2a44;
+}
+
+.login-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+#sideImage {
+    width: 50%;
+    object-fit: cover;
+}
+
+.form-section {
+    width: 50%;
+    padding: 50px 60px;
+    box-sizing: border-box;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 30px;
+}
+
+.icon {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background-color: #2f5dcc;
+    display: inline-block;
+}
+
+.brand-name {
+    font-size: 22px;
+    font-weight: bold;
+    color: #2f5dcc;
+}
+
+h1 {
+    margin-bottom: 6px;
+    color: black;
+}
+
+label {
+    font-weight: bold;
+    color: #1f2a44;
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    box-sizing: border-box;
+    border: 1px solid #b8c0d0;
+    border-radius: 4px;
+    background-color: white;
+}
+
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 12px;
+}
+
+.remember-label {
+    font-weight: normal;
+}
+
+#submit {
+    width: 100%;
+    padding: 12px;
+    background-color: #2f5dcc;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.error-message {
+    display: block;
+    color: red;
+    font-size: 14px;
+    min-height: 18px;
+}
+
+.signup-text {
+    margin-top: 16px;
+}
+
+a {
+    color: #2f5dcc;
+}
+
+@media (max-width: 800px) {
+    .login-container {
+        flex-direction: column;
+    }
+
+    #sideImage,
+    .form-section {
+        width: 100%;
+    }
+
+    #sideImage {
+        max-height: 220px;
+    }
+}

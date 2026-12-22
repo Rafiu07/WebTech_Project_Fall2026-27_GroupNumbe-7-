@@ -1,0 +1,220 @@
+body {
+    margin: 0;
+    font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+    background-color: antiquewhite;
+    color: #1f2a44;
+}
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 220px;
+    height: 100%;
+    background-color: #1f2a44;
+    padding-top: 24px;
+    box-sizing: border-box;
+}
+
+.sidebar .brand-name {
+    display: block;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    padding: 0 20px 24px;
+}
+
+.sidebar a {
+    display: block;
+    color: #d7deeb;
+    text-decoration: none;
+    padding: 12px 20px;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+    background-color: #2f5dcc;
+    color: white;
+}
+
+.sidebar a.logout {
+    margin-top: 20px;
+    color: #ffb4b4;
+}
+
+.main-section {
+    margin-left: 220px;
+    padding: 30px;
+}
+
+.top-bar {
+    position: relative;
+    text-align: right;
+    margin-bottom: 16px;
+}
+
+#profileBtn {
+    background-color: white;
+    color: #1f2a44;
+    border: 1px solid #d5dbe6;
+    padding: 8px 14px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.avatar {
+    display: inline-block;
+    width: 26px;
+    height: 26px;
+    line-height: 26px;
+    text-align: center;
+    border-radius: 50%;
+    background-color: #2f5dcc;
+    color: white;
+}
+
+#profileMenu {
+    display: none;
+    position: absolute;
+    right: 0;
+    top: 44px;
+    background-color: white;
+    border: 1px solid #d5dbe6;
+    border-radius: 6px;
+    min-width: 140px;
+    z-index: 2;
+}
+
+#profileMenu a {
+    display: block;
+    padding: 10px 14px;
+    color: #1f2a44;
+    text-decoration: none;
+}
+
+.welcome,
+.card {
+    background-color: white;
+    border-radius: 8px;
+    padding: 22px;
+    margin-bottom: 20px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+h1, h3, h4 {
+    color: black;
+    margin-top: 0;
+}
+
+#exploreBtn {
+    display: inline-block;
+    padding: 9px 18px;
+    background-color: #2f5dcc;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.stats {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.stat-box {
+    flex: 1;
+    min-width: 140px;
+    background-color: #e7eefc;
+    padding: 14px;
+    border-radius: 6px;
+}
+
+.stat-box strong {
+    display: block;
+    font-size: 24px;
+    margin-top: 6px;
+}
+
+.two-column {
+    display: flex;
+    gap: 20px;
+}
+
+.two-column .card {
+    flex: 1;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #d5dbe6;
+    padding: 9px;
+    text-align: left;
+}
+
+th {
+    background-color: #e7eefc;
+}
+
+.job {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    border-bottom: 1px solid #e5e7eb;
+    padding: 12px 0;
+}
+
+.job p {
+    margin: 4px 0;
+}
+
+.apply-btn {
+    display: inline-block;
+    padding: 8px 16px;
+    background-color: #2f5dcc;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+a {
+    color: #2f5dcc;
+}
+
+.pending {
+    color: #a15c00;
+}
+
+.approved {
+    color: green;
+}
+
+.rejected,
+.removed,
+.cancelled {
+    color: #b42318;
+}
+
+@media (max-width: 800px) {
+    .sidebar {
+        position: static;
+        width: 100%;
+        height: auto;
+    }
+
+    .main-section {
+        margin-left: 0;
+        padding: 16px;
+    }
+
+    .two-column,
+    .job {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}
