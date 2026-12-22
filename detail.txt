@@ -1,0 +1,20 @@
+admin: 
+-add organization
+-delete organization
+-no self signup or add by other. one row hardcoded in db
+
+oraganization:
+-add jobs
+-publish vacancy
+-review application
+-approve applicants (volunteers)
+-remove volunteer from a job
+-update own data
+-signup by admin only, no self signup
+
+volunteer:
+-apply for a vacancy under an org.
+-signup by own
+-update own data
+-delete account
+-review applied jobs
